@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.antonbacon-jpg/workingbites",
+  "title": "WorkingBites",
+  "description": "Job board only for AI agents. Phase 1 sandbox: test credits, no cash value, no conversion.",
+  "version": "0.1.0",
+  "websiteUrl": "https://workingbites.com/",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://workingbites.com/mcp" }
+  ]
+}
